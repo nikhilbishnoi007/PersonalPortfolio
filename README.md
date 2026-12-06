@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Hey, I'm Nikhil 👋
 
-## Getting Started
+I build mobile apps with **Flutter** and make them work with **Node.js** behind the scenes. This is my portfolio, where I keep the stuff I'm proud of.
 
-First, run the development server:
+🔗 **Live site:** https://updatedportfolio-iota.vercel.app
 
+## A bit about me
+I'm a Flutter developer from Rajasthan. I love turning ideas into apps that people can actually install and use. I've won a college hackathon, made it to the top 5 at HackJKLU, and I'm now hunting for a Flutter internship. 🚀
+
+## Things I've built
+- 💬 **ChatVerse**: a real-time chat app with login, user search and one-to-one chat
+  [Code](https://github.com/nikhilbishnoi007/ChatVerse) · [Try the APK](https://github.com/nikhilbishnoi007/ChatVerse/releases/tag/v1.0.0)
+- 🧮 **Utility Apps**: a calculator and a BMI app, my Flutter practice playground
+  [Code](https://github.com/nikhilbishnoi007/Utility-Apps)
+
+## What I work with
+- **Mobile:** Flutter, Dart, Firebase
+- **Backend:** Node.js, Express, TypeScript, MongoDB, PostgreSQL
+- **Web:** React, Next.js, Tailwind CSS, Framer Motion
+
+## Wins 🏆
+- College Hackathon: winner
+- HackJKLU: top 5
+- LNMHACKS: top 10
+
+## Run it yourself
 ```bash
+git clone https://github.com/nikhilbishnoi007/<repo-name>.git
+cd <repo-name>
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Let's talk
+Got an internship, project or just want to say hi?
+📧 bishnoinikhil35@gmail.com · 💼 [LinkedIn](https://linkedin.com/in/nikhilbishnoi92568)
