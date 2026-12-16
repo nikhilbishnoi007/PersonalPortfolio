@@ -70,7 +70,6 @@ export function Hero() {
       aria-label="Hero introduction"
       className="relative mx-auto flex min-h-screen max-w-6xl flex-col justify-center overflow-hidden px-6 pb-20 pt-28 sm:px-8"
     >
-      {/* Floating parallax geometric accents */}
       <motion.div
         aria-hidden
         style={prefersReduced ? undefined : { y: shapeOneY }}
