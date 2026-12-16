@@ -15,6 +15,7 @@ import { cn } from "@/lib/cn";
 export interface GlassCardProps {
   children: ReactNode;
   className?: string;
+  contentClassName?: string;
   tilt?: boolean;
   spotlight?: boolean;
   accent?: AccentTone;
@@ -36,6 +37,7 @@ const accentBorderHoverMap: Record<AccentTone, string> = {
 export function GlassCard({
   children,
   className,
+  contentClassName,
   tilt = true,
   spotlight = true,
   accent = "violet",
@@ -111,7 +113,7 @@ export function GlassCard({
           style={{ background: spotlightBackground }}
         />
       )}
-      <div className="relative z-10">{children}</div>
+      <div className={cn("relative z-10 min-h-0 flex-1 ",contentClassName)}>{children}</div>
     </motion.div>
   );
 }

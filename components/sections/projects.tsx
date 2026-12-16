@@ -20,14 +20,15 @@ type FilterOption = "All" | ProjectCategory;
 
 const filterOptions: readonly FilterOption[] = ["All", "Flutter", "Web"];
 
-function ProjectCard({ project }: { project: Project }) {
+function ProjectCard({ project,pinned }: { project: Project,pinned: boolean; }) {
   return (
     <GlassCard
       accent={project.accent}
-      className="flex h-full flex-col justify-between p-4 sm:p-5"
+      className="flex  w-full flex-col  p-4 sm:p-5"
+      contentClassName="flex flex-col justify-between gap-3"
     >
       <div>
-        <div className="relative aspect-[16/8] w-full overflow-hidden rounded-xl border border-white/10 bg-[#0b0b16] [@media(max-height:740px)]:aspect-[2.4/1]">
+        <div className={cn("relative  w-full overflow-hidden rounded-xl border border-white/10 bg-[#0b0b16]",pinned? "h-[clamp(150px,24svh,230px)]" : "aspect-[16/8]")}>
           <Image
             src={project.image}
             alt={`${project.title} preview artwork`}
@@ -86,7 +87,7 @@ function ProjectCard({ project }: { project: Project }) {
             aria-label={`${project.title} live demo`}
             className="inline-flex items-center gap-1.5 rounded-full border border-aurora-cyan/35 bg-aurora-cyan/10 px-3.5 py-1.5 font-mono text-xs text-aurora-cyan transition-colors hover:border-aurora-cyan/70 hover:bg-aurora-cyan/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-aurora-cyan"
           >
-            Live Demo
+            {project.liveLabel}
             <ExternalLink className="size-3.5" aria-hidden />
           </a>
         </div>
@@ -175,14 +176,14 @@ export function Projects() {
         <div
           className={cn(
             usePinnedHorizontal
-              ? "sticky top-0 flex h-screen flex-col justify-center overflow-hidden pt-20 pb-6"
+              ? "sticky top-0 flex h-[100svh] flex-col  overflow-hidden pt-20 pb-6"
               : "mx-auto max-w-6xl px-6 sm:px-8"
           )}
         >
           <div
             className={cn(
               "flex flex-col justify-between gap-4 md:flex-row md:items-end",
-              usePinnedHorizontal && "mx-auto w-full max-w-6xl px-6 sm:px-8"
+              usePinnedHorizontal && "mx-auto w-full max-w-6xl shrink-0 px-6 sm:px-8"
             )}
           >
             <SectionHeading
@@ -240,16 +241,16 @@ export function Projects() {
           {usePinnedHorizontal ? (
             <div
               ref={viewportRef}
-              className="mt-5 w-full overflow-hidden px-6 sm:px-8 xl:mt-7"
+              className="mt-5 min-h-0 w-full flex-1 overflow-hidden px-6 sm:px-8 xl:mt-7"
             >
               <motion.div
                 ref={trackRef}
                 style={{ x }}
-                className="mx-auto flex w-max max-w-none gap-6 pl-[max(0px,calc((100vw-72rem)/2))] pr-16 will-change-transform"
+                className="mx-auto flex h-full w-max max-w-none items-stretch gap-6 pl-[max(0px,calc((100vw-72rem)/2))] pr-16 will-change-transform"
               >
                 {filteredProjects.map((project) => (
-                  <div key={project.id} className="w-[380px] shrink-0 xl:w-[410px]">
-                    <ProjectCard project={project} />
+                  <div key={project.id} className="flex h-full w-[410px] shrink-0 ">
+                    <ProjectCard project={project} pinned  />
                   </div>
                 ))}
               </motion.div>
@@ -259,9 +260,9 @@ export function Projects() {
               {filteredProjects.map((project) => (
                 <div
                   key={project.id}
-                  className="w-[86vw] max-w-[390px] shrink-0 snap-start lg:w-auto lg:max-w-none"
+                  className="flex w-[86vw] max-w-[390px] shrink-0 snap-start lg:w-auto lg:max-w-none"
                 >
-                  <ProjectCard project={project} />
+                  <ProjectCard project={project} pinned={false}/>
                 </div>
               ))}
             </div>
