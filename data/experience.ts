@@ -32,7 +32,7 @@ export const experiences: readonly ExperienceItem[] = [
     kind: "education",
     role: "Master of Computer Applications (MCA)",
     organization: "Pursuing Postgraduate Studies",
-    period: "2025 — Present",
+    period: "2026 — Present",
     location: "India",
     summary:
       "Deepening foundations in distributed systems, database internals, software architecture, and applied machine learning.",
@@ -46,7 +46,7 @@ export const experiences: readonly ExperienceItem[] = [
     kind: "education",
     role: "Bachelor of Computer Applications (BCA)",
     organization: "Undergraduate Degree — Completed",
-    period: "2022 — 2025",
+    period: "2023 — 2026",
     location: "India",
     summary:
       "Graduated with strong grounding in data structures, DBMS, operating systems, and full-stack web engineering.",
