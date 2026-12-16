@@ -13,6 +13,7 @@ export interface Project {
   image: string;
   githubUrl: string;
   liveUrl?: string;
+   liveLabel:string;
   year: string;
 }
 
@@ -29,6 +30,7 @@ export const projects: readonly Project[] = [
     image: "/images/projects/chatverse.svg",
     githubUrl: "https://github.com/nikhilbishnoi007/ChatVerse",
     liveUrl:"https://github.com/nikhilbishnoi007/ChatVerse/releases/tag/v1.0.0",
+    liveLabel:"Install apk",
     year: "2026",
   },
   {
@@ -43,22 +45,24 @@ export const projects: readonly Project[] = [
     image: "/images/projects/globallens.svg",
     githubUrl: "https://github.com/nikhilbishnoi007/GlobalLens",
     liveUrl:"https://github.com/nikhilbishnoi007/GlobalLens/releases/tag/v1.0.0",
+    liveLabel:"Install apk",
     year: "2026",
   },
-  // {
-  //   id: "fitai",
-  //   title: "FitAI",
-  //   category: "Web",
-  //   tagline: "Adaptive workout & nutrition planner with telemetry tracking",
-  //   description:
-  //     "Full-stack fitness companion powered by a Node.js & PostgreSQL backend for structured macro goals, progression logs, and AI-assisted routines.",
-  //   stack: ["Next.js", "TypeScript", "Node.js", "PostgreSQL"],
-  //   accent: "violet",
-  //   image: "/images/projects/fitai.svg",
-  //   githubUrl: "https://github.com/nikhilsinwar/fitai",
-  //   liveUrl: "https://example.com/fitai",
-  //   year: "2026",
-  // },
+  {
+    id: "utility-app",
+    title: "Utility App",
+    category: "Flutter",
+    tagline: "Multi-screen Flutter toolkit: calculator, BMI checker and todo manager",
+    description:
+      "Cross-platform Flutter app with clean multi-screen navigation: a calculator for everyday math, a BMI calculator with instant health-range feedback, and a todo manager with BLoC-based state management.",
+    stack: ["Flutter", "Dart", "BLoC", "Material UI"],
+    accent: "cyan",
+    image: "/images/projects/fitai.svg",
+    githubUrl: "https://github.com/nikhilbishnoi007/Utility-Apps",
+    liveUrl: "https://github.com/nikhilbishnoi007/Utility-Apps/releases/tag/v1.0.0",
+    liveLabel:"Install apk",
+    year: "2026",
+  },
   {
     id: "incognito",
     title: "Incognito",
@@ -71,6 +75,7 @@ export const projects: readonly Project[] = [
     image: "/images/projects/incognito.svg",
     githubUrl: "https://github.com/nikhilbishnoi007/Incognito",
     liveUrl: "https://incognito-eight-lovat.vercel.app/",
+    liveLabel:"Live Demo",
     year: "2025",
   },
   {
@@ -85,20 +90,22 @@ export const projects: readonly Project[] = [
     image: "/images/projects/inkwell.svg",
     githubUrl: "https://github.com/nikhilbishnoi007/Inkwell",
     liveUrl: "https://ink-well-black.vercel.app/",
+    liveLabel:"Live Demo",
     year: "2026",
   },
   {
     id: "lume",
     title: "Lume",
     category: "Web",
-    tagline: "Ambient focus workspace & collaborative task timer",
+    tagline: "Social photo-sharing platform with secure auth & cloud media",
     description:
-      "Minimal glassmorphic productivity suite combining Pomodoro cycles, persistent session analytics, and low-latency state sync.",
-    stack: ["Next.js", "Framer Motion", "PostgreSQL", "Tailwind CSS"],
+      "Full-stack photo-sharing app: upload posts with captions and tags, explore a random feed, and manage your profile. Features JWT auth with refresh token rotation and OTP email verification.",
+    stack: ["Next.js", "Express.js", "MongoDB",],
     accent: "violet",
     image: "/images/projects/lume.svg",
     githubUrl: "https://github.com/nikhilbishnoi007/Lume",
     liveUrl: "https://lume-nine-gamma.vercel.app/",
+    liveLabel:"Live Demo",
     year: "2026",
   },
   {
@@ -112,6 +119,7 @@ export const projects: readonly Project[] = [
     accent: "cyan",
     image: "/images/projects/trendywear.svg",
     githubUrl: "https://github.com/nikhilbishnoi007/TrendWear",
+    liveLabel:"Live Demo",
     year: "2026",
   },
 ];
