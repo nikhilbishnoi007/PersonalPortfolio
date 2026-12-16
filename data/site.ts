@@ -23,7 +23,7 @@ export const site = {
   title: "Nikhil Sinwar — Full-Stack, Backend & Flutter Developer",
   description:
     "Portfolio of Nikhil Sinwar, a backend-focused Full-Stack Developer and Flutter Developer building resilient APIs, scalable web platforms, and fluid mobile apps.",
-  url: "https://nikhilsinwar.dev",
+  url: "https://personal-portfolio-nine-sigma-61.vercel.app/",
   location: "India",
   email: "bishnoinikhil35@gmail.com",
   resumeUrl: "/resume.pdf",
@@ -51,13 +51,13 @@ export const site = {
   socials: [
     {
       name: "GitHub",
-      href: "https://github.com/nikhilsinwar",
-      handle: "github.com/nikhilsinwar",
+      href: "https://github.com/nikhilbishnoi007",
+      handle: "ggithub.com/nikhilbishnoi007",
     },
     {
       name: "LinkedIn",
-      href: "https://linkedin.com/in/nikhilsinwar",
-      handle: "linkedin.com/in/nikhilsinwar",
+      href: "https://www.linkedin.com/in/nikhilbishnoi92568",
+      handle: "linkedin.com/in/nikhilbishnoi92568",
     },
     {
       name: "Email",
